@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<employees>
+	<employee>
+		<id>1</id>
+		<firstName>FirstName1</firstName>
+		<lastName>LastName1</lastName>
+		<position>Project Manager</position>
+		<department>Operations</department>
+		<hireDate>2019-02-01</hireDate>
+		<salary>71000</salary>
+		<projects>
+			<project>
+				<name>Project B</name>
+				<startDate>2019-01-01</startDate>
+				<endDate>2019-07-30</endDate>
+			</project>
+			<project>
+				<name>Project C</name>
+				<startDate>2019-02-01</startDate>
+				<endDate>2019-08-30</endDate>
+			</project>
+		</projects>
+	</employee>
+	<employee>
+		<id>2</id>
+		<firstName>FirstName2</firstName>
+		<lastName>LastName2</lastName>
+		<position>Software Engineer</position>
+		<department>IT</department>
+		<hireDate>2019-03-01</hireDate>
+		<salary>72000</salary>
+		<projects>
+			<project>
+				<name>Project C</name>
+				<startDate>2019-01-01</startDate>
+				<endDate>2019-07-30</endDate>
+			</project>
+			<project>
+				<name>Project D</name>
+				<startDate>2019-02-01</startDate>
+				<endDate>2019-08-30</endDate>
+			</project>
+		</projects>
+	</employee>
+	<employee>
+		<id>3</id>
+		<firstName>FirstName3</firstName>
+		<lastName>LastName3</lastName>
+		<position>Project Manager</position>
+		<department>Operations</department>
+		<hireDate>2019-04-01</hireDate>
+		<salary>73000</salary>
+		<projects>
+			<project>
+				<name>Project D</name>
+				<startDate>2019-01-01</startDate>
+				<endDate>2019-07-30</endDate>
+			</project>
+			<project>
+				<name>Project E</name>
+				<startDate>2019-02-01</startDate>
+				<endDate>2019-08-30</endDate>
+			</project>
+		</projects>
+	</employee>
+</employees>	
